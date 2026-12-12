@@ -838,7 +838,7 @@ export const QUESTIONS: Question[] = [
       "No, because therapeutic privilege covers rare risks",
     ],
     answer: 1,
-    why: "Canterbury: the patient's right of self-decision shapes the duty to disclose, and material risks are those a reasonable patient would find significant. About half of states use this standard and others a professional (physician) standard, so it varies by state.",
+    why: "Canterbury: the patient's right of self-decision shapes the duty to disclose, and material risks are those a reasonable patient would find significant. In a 2007 count 25 states and DC used this standard and 23 a professional (physician) standard, so it varies by state.",
     src: ["canterbury", "spatz-2016"],
   },
   {

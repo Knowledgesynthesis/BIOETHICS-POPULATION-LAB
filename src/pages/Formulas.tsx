@@ -20,13 +20,13 @@ const GROUPS: { title: string; src: string[]; items: F[] }[] = [
   },
   {
     title: 'Risk and effect measures',
-    src: ['cdc-ss1978-3'],
+    src: ['cdc-ss1978-3', 'zhang-yu-1998'],
     items: [
       { name: 'Absolute risk reduction', formula: 'ARR = CER − EER', example: '10% − 6% = 4 percentage points' },
       { name: 'Relative risk', formula: 'RR = EER / CER = [a/(a+b)] / [c/(c+d)]', example: '6% / 10% = 0.6' },
       { name: 'Relative risk reduction', formula: 'RRR = 1 − RR = ARR / CER', example: '1 − 0.6 = 40%', note: 'Same RRR gives a tiny ARR when baseline risk is low.' },
       { name: 'Number needed to treat', formula: 'NNT = 1 / ARR', example: '1 / 0.04 = 25 (round up)', note: 'Always state the time frame. NNH = 1 / ARI.' },
-      { name: 'Odds ratio', formula: 'OR = ad / bc', example: 'Case-control: 40×80 / (20×60) ≈ 2.7', note: 'Approximates RR only when the outcome is rare (<10%).' },
+      { name: 'Odds ratio', formula: 'OR = ad / bc', example: 'Case-control: 40×80 / (20×60) ≈ 2.7', note: 'Approximates RR only when the outcome is rare (<10%). Otherwise RR = OR / [(1 − P0) + P0 × OR], P0 = risk in the unexposed.' },
       { name: 'Attributable risk (exposed)', formula: 'AR = Ie − Iu;  AR% = (RR − 1) / RR', example: 'RR 4 → 75% of cases in the exposed are due to exposure' },
       { name: 'Population attributable fraction', formula: 'PAF = Pe(RR − 1) / [1 + Pe(RR − 1)]', example: 'Pe 30%, RR 3 → 0.6 / 1.6 ≈ 38%', note: 'Use the Miettinen form, pc(RR − 1)/RR, when RR is confounder-adjusted.' },
       { name: 'Vaccine efficacy', formula: 'VE = 1 − RR = (ARU − ARV) / ARU', example: 'Attack rate 2% vaccinated, 20% unvaccinated → 90%' },

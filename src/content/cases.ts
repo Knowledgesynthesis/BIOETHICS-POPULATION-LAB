@@ -2173,10 +2173,10 @@ export const CASES: CaseFile[] = [
             feedback: 'States differ; some have permissive duties and a few none.',
           },
           {
-            text: 'It varies by state: by one tally of NCSL’s 2022 table, about 28 states mandatory, 18 permissive, 3 with no duty, and Georgia mixed; know your state’s statute',
+            text: 'It varies by state: in NCSL’s 2022 table, 27 states are mandatory, 16 states plus DC permissive, 3 split by profession and 3 have no duty; know your state’s statute',
             correct: true,
             feedback:
-              'In a mandatory state you must act when the statute’s conditions are met; in a permissive state you may disclose. Counts are a self-tally of a 2022 table.',
+              'In a mandatory state you must act when the statute’s conditions are met; in a permissive state you may disclose. Counts are our tally of NCSL’s 2022 table.',
           },
         ],
       },

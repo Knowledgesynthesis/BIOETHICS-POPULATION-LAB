@@ -293,7 +293,7 @@ const MAID: Record<string, string> = {
 export function Maid() {
   const [sel, setSel] = useState('NY');
   return (
-    <Frame id="maid" title="Where medical aid in dying is legal (December 2026)" sub="13 states and DC. Tap a state." src={['maid-states']}>
+    <Frame id="maid" title="Where medical aid in dying is legal (December 2026)" sub="13 states and DC. Tap a state." src={['maid-states', 'maid-de', 'maid-ny', 'maid-il']}>
       <svg viewBox="0 0 480 330" className="w-full max-w-xl" role="img" aria-label="US tile map of medical aid in dying laws">
         {TILES.map(([s, x, y]) => {
           const on = !!MAID[s];

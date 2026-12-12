@@ -11,7 +11,7 @@ import { Ring } from '@/components/ui/Ring';
 import { TopicIcon } from '@/components/ui/TopicIcon';
 
 const CHANGED = [
-  'HIPAA right of access: 15 days instead of 30 from July 19, 2027, with free inspection and online access.',
+  'HIPAA right of access: 15 days instead of 30 from July 19, 2027, with free inspection and copies sent to a personal health app.',
   'Joint Commission National Performance Goals replaced the Patient Safety Goals in January 2026.',
   'Medical aid in dying is now legal in 13 states and DC, with Delaware, New York and Illinois added in 2026.',
   'The US lost measles elimination status in 2026 after 6,943 cases this year.',
