@@ -57,9 +57,9 @@ export default function Home() {
                 <h2 className="font-semibold" style={{ color: `hsl(${pl.hue} 60% 42%)` }}>{pl.name}</h2>
                 <span className="text-xs text-muted-foreground">{pl.blurb}</span>
               </div>
-              <div className="grid gap-1">
+              <div className="grid grid-cols-1 gap-1">
                 {ms.filter((m) => m.t.pillar === pid).map(({ t, v }) => (
-                  <Link key={t.id} to={`/learn/${t.id}`} className="flex items-center gap-3 rounded-xl p-1.5 hover:bg-muted">
+                  <Link key={t.id} to={`/learn/${t.id}`} className="flex min-w-0 items-center gap-3 rounded-xl p-1.5 hover:bg-muted">
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl" style={{ background: `hsl(${t.hue} 70% 50% / .15)` }}><TopicIcon name={t.icon} className="h-5 w-5" style={{ color: `hsl(${t.hue} 65% 40%)` }} /></span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-sm font-medium">{t.name}</span>
