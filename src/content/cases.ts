@@ -1954,7 +1954,7 @@ export const CASES: CaseFile[] = [
             text: 'Yes; every state and DC allows minors to consent to STI testing and treatment, though age limits and details vary by state',
             correct: true,
             feedback:
-              'Per Guttmacher, 39 states plus DC allow it regardless of age and the rest set a minimum age. Check your state.',
+              'Per Guttmacher (August 2026), 8 states set a minimum age; the other 42 and DC allow it at any age. Check your state.',
           },
         ],
       },
@@ -1992,7 +1992,7 @@ export const CASES: CaseFile[] = [
             text: 'Disclosure is at your discretion; weigh her safety and willingness to return, discuss it with her, and follow your state’s exact rule',
             correct: true,
             feedback:
-              'About 18 states permit, but do not require, informing parents about STI care. Permission is not an obligation.',
+              'About 14 states permit informing parents about STI care, and a few require it only in specific circumstances. Permission is not an obligation.',
           },
           {
             text: 'You must inform the parents',
@@ -2014,14 +2014,14 @@ export const CASES: CaseFile[] = [
         choices: [
           {
             text: 'Every state requires parental consent for contraception under 18',
-            feedback: 'No state requires parental consent for contraception.',
+            feedback: 'Only 2 states (Texas and Idaho) require parental consent; most do not.',
           },
           {
             text: 'Contraception is federal law, so the rules are identical everywhere',
             feedback: 'Minors’ consent to contraception is set by state law and varies.',
           },
           {
-            text: 'It varies by state: 27 states plus DC explicitly allow all minors (or those above an age) to consent, 19 allow certain categories, 4 have no explicit policy, and none require parental consent',
+            text: 'It varies by state: 23 states plus DC explicitly allow minors to consent, 16 allow it in specific circumstances, 2 (Texas and Idaho) require parental consent, and the rest have no explicit policy',
             correct: true,
             feedback:
               'Know your state’s rule; where no explicit policy exists, mature-minor doctrine and clinic policy matter.',
@@ -2031,7 +2031,7 @@ export const CASES: CaseFile[] = [
     ],
     takeaway:
       'Minors can consent to STI care in every state (details vary). When a minor lawfully consents, the parent is generally not her HIPAA personal representative for that care, and state law decides parental access.',
-    src: ['guttmacher-minors', 'hipaa-502'],
+    src: ['guttmacher-minors', 'guttmacher-contra', 'hipaa-502'],
   },
 
   // ─────────────────────────────────────────── integrated 2

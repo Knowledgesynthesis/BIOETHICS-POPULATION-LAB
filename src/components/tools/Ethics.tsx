@@ -101,18 +101,18 @@ const MINORS: Record<string, TreeNode> = {
   eman: {
     q: 'Is the minor emancipated (married, military, court order, or as state law defines)?',
     options: [
-      { label: 'Yes', result: { tone: 'ok', title: 'The minor consents as an adult', body: 'Emancipation criteria are set by each state.', src: ['guttmacher-minors'] } },
+      { label: 'Yes', result: { tone: 'ok', title: 'The minor consents as an adult', body: 'Emancipation criteria are set by each state.' } },
       { label: 'No', next: 'svc' },
     ],
   },
   svc: {
     q: 'What care is it?',
     options: [
-      { label: 'STI testing or treatment', result: { tone: 'ok', title: 'Minor may consent in every state and DC', body: 'Some states set a minimum age. In some states the physician may, but need not, tell the parents.', src: ['guttmacher-minors'] } },
-      { label: 'Contraception', result: { tone: 'warn', title: 'Usually yes, but it varies', body: 'Many states explicitly allow all minors (or those above an age) to consent; others allow only certain groups; none requires parental consent. Title X clinics have their own rules.', src: ['guttmacher-minors'] } },
-      { label: 'Prenatal care', result: { tone: 'warn', title: 'Usually yes, but it varies', body: 'Most states let minors consent; a few limit it to mature minors and some have no policy.', src: ['guttmacher-minors'] } },
-      { label: 'Abortion', result: { tone: 'stop', title: 'Depends heavily on the state', body: 'Many states require parental consent or notice with a judicial bypass, and many now ban abortion regardless of age. Check current state law.', src: ['guttmacher-minors'] } },
-      { label: 'Outpatient mental health or substance use', result: { tone: 'warn', title: 'Often yes, with state age limits', body: 'Many states allow minors to consent above a set age. Federal Part 2 rules add confidentiality for substance use programs.', src: ['guttmacher-minors', 'part2-2024'] } },
+      { label: 'STI testing or treatment', result: { tone: 'ok', title: 'Minor may consent in every state and DC', body: '8 states set a minimum age. About 14 states let the physician tell the parents; most do not.', src: ['guttmacher-minors'] } },
+      { label: 'Contraception', result: { tone: 'warn', title: 'Usually yes, but it varies', body: '23 states and DC explicitly allow it and 16 more in specific circumstances. Texas and Idaho require parental consent (in Texas, even at Title X clinics).', src: ['guttmacher-contra'] } },
+      { label: 'Prenatal care', result: { tone: 'warn', title: 'Usually yes, but it varies', body: 'Many states let minors consent to pregnancy-related care, with different conditions. Check your state statute.' } },
+      { label: 'Abortion', result: { tone: 'stop', title: 'Depends heavily on the state', body: 'Many states require parental consent or notice with a judicial bypass, and many now ban abortion regardless of age. Check current state law.', src: ['guttmacher-abortion'] } },
+      { label: 'Outpatient mental health or substance use', result: { tone: 'warn', title: 'Often yes, with state age limits', body: 'Many states allow minors to consent above a set age. Federal Part 2 rules add confidentiality for substance use programs.', src: ['part2-2024'] } },
       { label: 'Elective surgery or routine care', result: { tone: 'info', title: 'Parent or guardian consents; get the minor’s assent', body: 'Some states recognize mature minors for some decisions. Involve the adolescent in proportion to maturity.', src: ['aap-religion'] } },
     ],
   },
@@ -121,7 +121,7 @@ export function Minors() {
   return (
     <div className="space-y-2">
       <Tree id="minors" title="Can this minor consent alone?" sub="When the minor can lawfully consent, HIPAA usually treats them as the one who controls the record; state law decides what parents may see." src={['hipaa-502']} start="start" nodes={MINORS} />
-      <div className="flex items-center gap-2 text-xs text-muted-foreground"><Varies /> Counts come from Guttmacher’s state overview and change often.</div>
+      <div className="flex items-center gap-2 text-xs text-muted-foreground"><Varies /> Counts are from Guttmacher’s state tables as of August 2026 and change often.</div>
     </div>
   );
 }
@@ -422,7 +422,7 @@ const EMT: Record<string, TreeNode> = {
   emc: {
     q: 'The exam shows an acute STEMI. Does the hospital have a cath lab available?',
     options: [
-      { label: 'Yes', result: { tone: 'ok', title: 'Stabilize here', body: 'Treat within the hospital’s capability. Admission ends the EMTALA duty for that patient (other rules then apply).', src: ['emtala-statute', 'emtala-489'] } },
+      { label: 'Yes', result: { tone: 'ok', title: 'Stabilize here', body: 'Treat within the hospital’s capability. Admitting the patient in good faith ends the EMTALA duty (other rules then apply).', src: ['emtala-statute', 'emtala-489'] } },
       { label: 'No', next: 'transfer' },
     ],
   },
