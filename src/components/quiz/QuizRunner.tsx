@@ -79,7 +79,7 @@ export function QuizRunner({ questions, showTopic = false, onDone }: { questions
               )}
             >
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-muted text-xs font-bold">{String.fromCharCode(65 + k)}</span>
-              <span className="flex-1">{q.choices[k]}</span>
+              <span className="min-w-0 flex-1">{q.choices[k]}</span>
               {picked !== null && isAns && <CheckCircle2 className="h-5 w-5 text-emerald-500" />}
               {isPicked && !isAns && <XCircle className="h-5 w-5 text-rose-500" />}
             </button>

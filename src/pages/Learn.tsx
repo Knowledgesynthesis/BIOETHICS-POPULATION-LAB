@@ -27,7 +27,7 @@ export default function Learn() {
                 <Link key={t.id} to={`/learn/${t.id}`}>
                   <Card className="flex h-full gap-3 p-4 transition hover:-translate-y-0.5 hover:shadow-md">
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl" style={{ background: `hsl(${t.hue} 70% 50% / .15)` }}><TopicIcon name={t.icon} className="h-5 w-5" style={{ color: `hsl(${t.hue} 65% 40%)` }} /></span>
-                    <span className="flex-1">
+                    <span className="min-w-0 flex-1">
                       <span className="block font-semibold">{t.name}</span>
                       <span className="block text-sm text-muted-foreground">{t.oneLiner}</span>
                     </span>

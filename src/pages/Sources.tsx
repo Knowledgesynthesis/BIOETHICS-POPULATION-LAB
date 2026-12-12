@@ -22,7 +22,7 @@ export default function Sources() {
           {sorted.map((s) => (
             <li key={s.id} className="flex items-start gap-3 p-3 text-sm">
               <span className="w-12 shrink-0 font-semibold tabular-nums text-muted-foreground">{s.year}</span>
-              <span className="flex-1">
+              <span className="min-w-0 flex-1">
                 <a href={s.url} target="_blank" rel="noreferrer" className="font-medium text-primary hover:underline">{s.label}</a>
                 {s.note && <span className="block text-xs text-muted-foreground">* {s.note}</span>}
               </span>

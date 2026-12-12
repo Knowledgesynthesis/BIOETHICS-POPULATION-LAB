@@ -74,7 +74,7 @@ export function CasePlayer({ c }: { c: CaseFile }) {
                 disabled={solved || was}
                 className={cn('flex w-full items-center gap-2 rounded-xl border p-3 text-left text-sm transition', !solved && !was && 'hover:border-primary hover:bg-primary/5', was && ch.correct && 'border-emerald-500 bg-emerald-500/10', was && !ch.correct && 'border-rose-500/60 bg-rose-500/5 opacity-80')}
               >
-                <span className="flex-1">{ch.text}</span>
+                <span className="min-w-0 flex-1">{ch.text}</span>
                 {was && (ch.correct ? <CheckCircle2 className="h-5 w-5 text-emerald-500" /> : <XCircle className="h-5 w-5 text-rose-500" />)}
               </button>
               {was && <p className={cn('fade-in mt-1 px-3 text-sm', ch.correct ? 'text-emerald-700 dark:text-emerald-300' : 'text-muted-foreground')}>{ch.feedback}</p>}

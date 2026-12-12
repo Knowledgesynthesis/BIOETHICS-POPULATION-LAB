@@ -20,7 +20,7 @@ export default function Cases() {
             <Link key={c.id} to={`/cases/${c.id}`}>
               <Card className="flex h-full gap-3 p-4 transition hover:shadow-md" style={{ borderLeft: `4px solid hsl(${t.hue} 65% 50%)` }}>
                 <TopicIcon name={t.icon} className="mt-1 h-5 w-5 shrink-0" style={{ color: `hsl(${t.hue} 65% 45%)` }} />
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <div className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{c.id.startsWith('case-int') ? 'Mixed' : t.short} · {c.steps.length} steps</div>
                   <div className="font-semibold">{c.title}</div>
                   <div className="mt-1 line-clamp-2 text-sm text-muted-foreground">{c.setting}</div>
